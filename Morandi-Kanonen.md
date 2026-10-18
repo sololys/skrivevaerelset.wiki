@@ -28,14 +28,22 @@
 
 ---
 
-## 3. Morandi Triptych (Studie I–III)
+## 3. Morandi-Studiene (Studie I–VII)
 
-1. **Studie I — Den Enstendige (`morandi_01_enstendig.jpg`):**
+1. **Studie I — Den Enstendige (`morandi/morandi_01_enstendig.jpg`):**
    Matt, kalket geometri i morgenskygge. Fokus på volumets tyngde og fraværet av speilblanke flater.
-2. **Studie II — Pop-Art (`morandi_02_popart.jpg`):**
+2. **Studie II — Pop-Art (`morandi/morandi_02_popart.jpg`):**
    Tredimensjonalt silketrykk-relieff med fysisk papirkorn, Ben-Day-raster og kontrollert registerforskyvning i sinoberrødt (`#d63e2a`) og kremhvitt.
-3. **Studie III — Maksimalistisk Minimalisme (`morandi_03_maksimalistisk_minimalisme.jpg`):**
+3. **Studie III — Maksimalistisk Minimalisme (`morandi/morandi_03_maksimalistisk_minimalisme.jpg`):**
    Tett gruppert stilleben der maksimal romlig spenning oppnås med et minimum av former og palett.
+4. **Studie IV — Det Pikselerte Stilleben (`morandi/morandi_04_pikselert_stilleben.jpg`):**
+   Fire keramiske beholdere i skrått morgenlys der kalkflaten møter diskrete registerkorn.
+5. **Studie V — Morandi-Registeret (`morandi/morandi_05_register_open_hold_kill.jpg`):**
+   Verkstedbordets fysiske domstol (`OPEN / HOLD / KILL`): skyvelære, granittkube, ubrent leire og sprukket kalkstein (*«Stillness is dynamic. It has found a form that no longer requires explanation.»*).
+6. **Studie VI — Fokuspunktet (`morandi/fokuspunktet_ku_paa_avstand.jpg`):**
+   Landeveiens forsvinningspunkt under ett enkelt punkt (*«Som en ku på avstand. Enkelt. Virkelig. Alt nok.»*).
+7. **Studie VII — Materiens Vekt i Tømmerfjøset (`morandi/sellanraa_fjoset_bruda.png`):**
+   Kua med bjella («Bruda»), høygaffelen, melkespannet og kornsekken i morgensola på nybrottet.
 
 ---
 
