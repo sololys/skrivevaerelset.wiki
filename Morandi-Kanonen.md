@@ -28,8 +28,10 @@
 
 ---
 
-## 3. Morandi-Studiene (Studie I–VII)
+## 3. Hovedfrisen & Morandi-Studiene (0 & Studie I–VIII)
 
+0. **Hovedfrise — Kua ved Solnedgangens Symbolske Vei (`morandi/kua_ved_solnedgangens_symbolske_vei.png`):**
+   Den store syntesen der tømmerfjøset, Morandi-krukkene, skifertavlen ($W \circ \Omega \circ \Pi_K \circ \Phi$), fikspunkt-kua under den sorte solformørkelsen, høyrenessansens vitne-arkade og den oppslåtte kodeksen (*Generate → Project → Evaluate → Witness*) møtes på steingrunnen ved norskekysten.
 1. **Studie I — Den Enstendige (`morandi/morandi_01_enstendig.jpg`):**
    Matt, kalket geometri i morgenskygge. Fokus på volumets tyngde og fraværet av speilblanke flater.
 2. **Studie II — Pop-Art (`morandi/morandi_02_popart.jpg`):**
@@ -44,6 +46,8 @@
    Landeveiens forsvinningspunkt under ett enkelt punkt (*«Som en ku på avstand. Enkelt. Virkelig. Alt nok.»*).
 7. **Studie VII — Materiens Vekt i Tømmerfjøset (`morandi/sellanraa_fjoset_bruda.png`):**
    Kua med bjella («Bruda»), høygaffelen, melkespannet og kornsekken i morgensola på nybrottet.
+8. **Studie VIII — Kisel-Veven (`morandi/kisel_veven_tableau.png` / `verdensbiblioteket/veven.html`):**
+   Jacquard-hullkort og Cook–Levin-tableau vevd i sinober, oker, indigo og sorte bit-registre, koblet til det interaktive optiske hullkort-orgelet og subtraktive lydtempelet (*SoundSystem is a Tempel*).
 
 ---
 
