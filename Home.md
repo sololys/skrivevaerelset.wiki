@@ -74,6 +74,8 @@ Når kuvertene står dekket på furubordet i [Verdensbiblioteket](https://sololy
 * [[Morandi-Kanonen]] — Estetisk og typografisk spesifikasjon for Skriveværelset og Morandi Triptych (Studie I–III).
 * [[Verdensbiblioteket-og-Langbordet]] — Fullstendig oversikt over de 14 verkene, gjestenes kuverter og langbordets seks pilarer.
 * [[Pop-Art-Renaissance-Plates]] — Teknisk og filosofisk gjennomgang av *Plate I (The Grammar of Existence)* og *Plate II (State & Verification Sequencing)*.
+* [[Eposet-om-Arkivets-Rekonfigurering]] — *En filosofisk lignelse om total optimalisering, maskinell utrenskning og vernet om menneskelig støy (Seksjon I–V)*.
+* [[The-Promethean-Delusion]] — *The Promethean Delusion — Why Reality is Admitted, Not Generated (EN / NO)*.
 
 ---
 

@@ -4,6 +4,8 @@
 * [[Morandi-Kanonen]]
 * [[Verdensbiblioteket og Langbordet|Verdensbiblioteket-og-Langbordet]]
 * [[Pop-Art Renaissance Plates|Pop-Art-Renaissance-Plates]]
+* [[Eposet om Arkivets Rekonfigurering|Eposet-om-Arkivets-Rekonfigurering]]
+* [[The Promethean Delusion|The-Promethean-Delusion]]
 
 ---
 
