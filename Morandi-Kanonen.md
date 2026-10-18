@@ -1,0 +1,50 @@
+# Morandi-Kanonen — Den Subtraktive Estetikken
+
+> *«Ingenting er mer abstrakt enn den synlige verden når alt overflødig er skåret bort.»*
+
+**Skriveværelset** ([sololys.github.io/skrivevaerelset](https://sololys.github.io/skrivevaerelset/)) er konstruert etter fem ufravikelige estetiske og materielle invarianter:
+
+---
+
+## 1. Fargepalett (Kalk, Blekk og Oksidert Kobber)
+
+| Rolle | Fargekode | Beskrivelse |
+| :--- | :--- | :--- |
+| **Primært papir** | `#e6e1d6` | Tørr kalk, ubleket linpapir |
+| **Sekundært arkivblad** | `#dfd9cc` | Eldet bomullspapir for fotnoter og katalogkort |
+| **Kullsort trykksverte** | `#121211` | Hovedtekst og titteltypografi |
+| **Sekundær aske** | `#524f49` | Kommentarer, marginalia og metadata |
+| **Stille gråstein** | `#8c867a` | Kolofon, snittmerker og sekundære skillelinjer |
+| **Oksidert kobber** | `#6e3b26` | Sitatmarg, seglvoks og autorisasjonsmerker |
+| **Blyantstrek** | `#c5beaf` | Horisontale og vertikale skillelinjer (`1px solid`) |
+
+---
+
+## 2. Typografi
+
+* **Brødtekst og titler:** `'EB Garamond', 'Libre Baskerville', 'Georgia', serif`
+* **Linjehøyde:** `1.85` for uanstrengt lesero over lange tekstflater
+* **Spaltebredde:** `720px` (hovedsal) / `920px` (Verdensbibliotekets utstillingssal)
+
+---
+
+## 3. Morandi Triptych (Studie I–III)
+
+1. **Studie I — Den Enstendige (`morandi_01_enstendig.jpg`):**
+   Matt, kalket geometri i morgenskygge. Fokus på volumets tyngde og fraværet av speilblanke flater.
+2. **Studie II — Pop-Art (`morandi_02_popart.jpg`):**
+   Tredimensjonalt silketrykk-relieff med fysisk papirkorn, Ben-Day-raster og kontrollert registerforskyvning i sinoberrødt (`#d63e2a`) og kremhvitt.
+3. **Studie III — Maksimalistisk Minimalisme (`morandi_03_maksimalistisk_minimalisme.jpg`):**
+   Tett gruppert stilleben der maksimal romlig spenning oppnås med et minimum av former og palett.
+
+---
+
+## 4. Det Tause Snittet
+
+Når et tekststykke, et teknisk vedlegg eller et personlig blad tas ut av det offentlige rommet, etterlates aldri tomme plassholdere eller feilmeldinger, men kun snittmerket ved bokryggen:
+
+```text
+│
+│  — [ Blad skåret ut ved bokryggen ] —
+│
+```
