@@ -14,7 +14,7 @@
 
 * [Skriveværelset (Hovedsal)](https://sololys.github.io/skrivevaerelset/)
 * [Verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/)
-* [Kisel-Veven (SoundSystem)](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/veven.html)
+* [Kisel-Veven (Hullkort-Vev)](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/veven.html)
 * [Plansje I & II](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/sololys_popart_renaissance_plates.html)
 
 ---

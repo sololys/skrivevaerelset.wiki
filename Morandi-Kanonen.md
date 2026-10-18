@@ -47,7 +47,7 @@
 7. **Studie VII — Materiens Vekt i Tømmerfjøset (`morandi/sellanraa_fjoset_bruda.png`):**
    Kua med bjella («Bruda»), høygaffelen, melkespannet og kornsekken i morgensola på nybrottet.
 8. **Studie VIII — Kisel-Veven (`morandi/kisel_veven_tableau.png` / `verdensbiblioteket/veven.html`):**
-   Jacquard-hullkort og Cook–Levin-tableau vevd i sinober, oker, indigo og sorte bit-registre, koblet til det interaktive optiske hullkort-orgelet og subtraktive lydtempelet (*SoundSystem is a Tempel*).
+   Jacquard-hullkort og Cook–Levin-tableau vevd i sinober, oker, indigo og sorte bit-registre, koblet til det interaktive optiske hullkort- og registerbordet.
 
 ---
 
