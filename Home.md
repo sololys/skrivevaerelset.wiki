@@ -10,8 +10,9 @@ Velkommen til oppslagsverket og arkivkatalogen for **Skriveværelset** (`sololys
 
 | Rom | Beskrivelse | Lenke |
 | :--- | :--- | :--- |
-| **Skriveværelset (Hovedsal)** | Essayistiske fragmenter, arkivsnitt og *Morandi Triptych (Studie I–III)* | [sololys.github.io/skrivevaerelset](https://sololys.github.io/skrivevaerelset/) |
+| **Skriveværelset (Hovedsal)** | Essayistiske fragmenter, arkivsnitt og *Morandi-studiene (Studie I–VIII)* | [sololys.github.io/skrivevaerelset](https://sololys.github.io/skrivevaerelset/) |
 | **Verdensbiblioteket (Langbordet)** | De fjorten verkene, det dekkede langbordet i furu og gjestebudets serveringsprotokoll | [sololys.github.io/skrivevaerelset/verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/) |
+| **Kisel-Veven (SoundSystem is a Tempel)** | Interaktivt optisk hullkort-orgel, Cook–Levin-vev og subtraktiv dub-akustikk | [veven.html](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/veven.html) |
 | **Pop-Art Renaissance Plates** | *Plate I (The Grammar of Existence)* & *Plate II (State & Verification Sequencing)* | [sololys_popart_renaissance_plates.html](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/sololys_popart_renaissance_plates.html) |
 
 ---
