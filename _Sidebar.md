@@ -6,6 +6,7 @@
 * [[Pop-Art Renaissance Plates|Pop-Art-Renaissance-Plates]]
 * [[Eposet om Arkivets Rekonfigurering|Eposet-om-Arkivets-Rekonfigurering]]
 * [[The Promethean Delusion|The-Promethean-Delusion]]
+* [[Verkstedets Tilstandsrom|Verkstedets-Tilstandsrom]]
 
 ---
 
@@ -13,6 +14,7 @@
 
 * [Skriveværelset (Hovedsal)](https://sololys.github.io/skrivevaerelset/)
 * [Verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/)
+* [Kisel-Veven (SoundSystem)](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/veven.html)
 * [Plansje I & II](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/sololys_popart_renaissance_plates.html)
 
 ---
