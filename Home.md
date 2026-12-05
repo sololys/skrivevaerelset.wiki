@@ -11,7 +11,7 @@ Velkommen til oppslagsverket og arkivkatalogen for **Skriveværelset** (`sololys
 | Rom | Beskrivelse | Lenke |
 | :--- | :--- | :--- |
 | **Skriveværelset (Hovedsal)** | Essayistiske fragmenter, arkivsnitt og *Morandi-studiene (Studie I–VIII)* | [sololys.github.io/skrivevaerelset](https://sololys.github.io/skrivevaerelset/) |
-| **Verdensbiblioteket (Langbordet)** | De fjorten verkene, det dekkede langbordet i furu og gjestebudets serveringsprotokoll | [sololys.github.io/skrivevaerelset/verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/) |
+| **Verdensbiblioteket (Langbordet)** | De femten verkene og kuvertene, det dekkede langbordet i furu og gjestebudets serveringsprotokoll | [sololys.github.io/skrivevaerelset/verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/) |
 | **Kisel-Veven (Jacquard & Cook–Levin)** | Interaktivt optisk hullkort- og registerbord over Cook–Levin-veven | [veven.html](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/veven.html) |
 | **Pop-Art Renaissance Plates** | *Plate I (The Grammar of Existence)* & *Plate II (State & Verification Sequencing)* | [sololys_popart_renaissance_plates.html](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/sololys_popart_renaissance_plates.html) |
 
@@ -35,14 +35,14 @@ Velkommen til oppslagsverket og arkivkatalogen for **Skriveværelset** (`sololys
 
 ---
 
-## III. Langbordets Topologi (De seks pilarene i Verdensbiblioteket)
+## III. Langbordets Topologi (De syv pilarene i Verdensbiblioteket)
 
 Når kuvertene står dekket på furubordet i [Verdensbiblioteket](https://sololys.github.io/skrivevaerelset/verdensbiblioteket/), trer rommets indre struktur frem som et lukket koordinatsystem over menneskelig erkjennelse og ansvar:
 
 ### 1. Naturens Skranke (Fysikk, Topologi og Likevekt)
 * **Rolf Landauer (1961):** *Irreversibility and Heat Generation in the Computing Process* — Informasjon er fysisk ($Q \ge k_B T \ln 2$). Intet valg er gratis; enhver sletting av tilstand koster varme i rommet.
 * **Henri Poincaré (1890 / 1908):** *Trelegemeproblemet & Science et Méthode* — Ikke-integrerbarhet, homokline skjæringer og grensen for lineær prediksjon.
-* **John Forbes Nash Jr. (1950):** *Equilibrium Points in $n$-Person Games & Isometrisk Innlejring* — Kakutani-fikspunktet der ingen aktør kan vinne på ensidig svik.
+* **John Forbes Nash Jr. (1950):** *Equilibrium Points in $n\text{-Person}$ Games & Isometrisk Innlejring* — Kakutani-fikspunktet der ingen aktør kan vinne på ensidig svik.
 
 ### 2. Samvittighetens Domstol (Det etiske bruddet)
 * **Sokrates (399 f.Kr.):** *Apologia & Daimonion* — Den indre stemmen som aldri kommanderer, men bare sier *«Hold!»* når en handling bryter med sannheten.
@@ -68,12 +68,15 @@ Når kuvertene står dekket på furubordet i [Verdensbiblioteket](https://sololy
 ### 6. Den Vertikale Målestaven (Fra Magellanskyene til Jordskorpen)
 * **Henrietta Swan Leavitt (1912) & Merle Antony Tuve (1925–1955):** *Period–Luminosity-loven, pulsert ionosfæreradar, nærhetsbrannrøret og seismisk dyppeiling* — Den ubrutte målestaven fra kefeidene i det dype kosmos og helt ned til Moho-grensen i jordskorpen.
 
+### 7. Det Lukkede Skrin (Linjerammen og Den Uåpnede Porten)
+* **De fem navnløse skriverne av Voynich-manuskriptet (ca. 1404–1438):** *Beinecke MS 408* — To hundre og førti kalveskinnssider med faste stavelseslåser ($h_2 \approx 2{,}0\text{ bit}$), rørkaskader og lukkede linjerammer som i seks hundre år har holdt stand i `HOLD` mot enhver tolk som mangler nøkkelen utenfra ($W_{\text{ext}}$).
+
 ---
 
 ## IV. Arkivblader i denne Wikien
 
 * [[Morandi-Kanonen]] — Estetisk og typografisk spesifikasjon for Skriveværelset og Morandi Triptych (Studie I–III).
-* [[Verdensbiblioteket-og-Langbordet]] — Fullstendig oversikt over de 14 verkene, gjestenes kuverter og langbordets seks pilarer.
+* [[Verdensbiblioteket-og-Langbordet]] — Fullstendig oversikt over de 15 verkene og kuvertene, gjestenes servering og langbordets syv pilarer.
 * [[Pop-Art-Renaissance-Plates]] — Teknisk og filosofisk gjennomgang av *Plate I (The Grammar of Existence)* og *Plate II (State & Verification Sequencing)*.
 * [[Eposet-om-Arkivets-Rekonfigurering]] — *En filosofisk lignelse om total optimalisering, maskinell utrenskning og vernet om menneskelig støy (Seksjon I–V)*.
 * [[The-Promethean-Delusion]] — *The Promethean Delusion — Why Reality is Admitted, Not Generated (EN / NO)*.
@@ -82,7 +85,7 @@ Når kuvertene står dekket på furubordet i [Verdensbiblioteket](https://sololy
 
 ## V. Inskripsjon over Gjestebudet
 
-> *Sytten stemmer ved furubordet, og én som holder vakt.*  
+> *Toogtyve stemmer ved furubordet, og én som holder vakt.*  
 > *Her veies hvert ord mot jernalen, hver tanke mot sin varme,*  
 > *fra stjernetåken på glassplaten til granitten under vår fot —*  
 > *og ingen lov gjelder før noen har satt sitt eget navn under.*  
